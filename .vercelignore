@@ -1,0 +1,7 @@
+.node
+node_modules
+.next
+.claude
+run-dev.cmd
+devserver.log
+*.log

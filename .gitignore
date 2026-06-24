@@ -1,0 +1,21 @@
+# dependencies
+/node_modules
+
+# next.js build output
+/.next
+/out
+
+# portable node + local run helper (this machine only)
+/.node
+/run-dev.cmd
+
+# vercel
+/.vercel
+
+# local tooling config (machine-specific paths)
+/.claude
+
+# logs / os
+*.log
+.DS_Store
+Thumbs.db
